@@ -48,11 +48,16 @@
       "wall_clock_breakdown": true
     }
   },
+  "schema_notes": {
+    "steps": "Deprecated; use micro_steps and optimizer_steps for clarity."
+  },
   "epochs": [
     {
       "epoch_idx": 1,
       "epoch_wall_time_sec": 12.5,
       "steps": 100,
+      "micro_steps": 100,
+      "optimizer_steps": 25,
       "tokens_processed_global": 204800,
       "tokens_per_sec_global": 16384.0,
       "train_loss_avg_global": 2.1,
